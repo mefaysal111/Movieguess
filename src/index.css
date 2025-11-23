@@ -1,0 +1,126 @@
+
+/* Basic Reset & Body Styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1a1a2e; /* Dark background for a cinematic feel */
+  color: #e0e0e0; /* Light text color */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Full viewport height */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Main Container for the Game */
+.main-container {
+  background-color: #2c2c54; /* Slightly lighter dark background for the card */
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+/* Header */
+.main-container h1 {
+  color: #8d8dff; /* A nice highlight color */
+  margin-bottom: 30px;
+  font-size: 2.2em;
+  font-weight: 700;
+}
+
+/* Input Field */
+.main-container input[type="text"] {
+  width: calc(100% - 20px); /* Full width minus padding */
+  padding: 12px 10px;
+  margin-bottom: 20px;
+  border: 1px solid #4a4a7a;
+  border-radius: 8px;
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  font-size: 1.1em;
+  outline: none; /* Remove outline on focus */
+  transition: border-color 0.3s ease;
+}
+
+.main-container input[type="text"]:focus {
+  border-color: #8d8dff; /* Highlight on focus */
+}
+
+/* Buttons */
+.main-container  button {
+  background-color: #8d8dff;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 0 10px 20px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.main-container  button:hover {
+  background-color: #6a6ad6; /* Darker shade on hover */
+  transform: translateY(-2px);
+}
+
+/* .main-container  button:disabled {
+  background-color: #5a5a8a;
+  cursor: not-allowed;
+  opacity: 0.7;
+} */
+
+/* Loading State */
+.loading-message {
+  font-size: 1.2em;
+  color: #8d8dff;
+  margin-top: 20px;
+}
+
+/* Movie Card */
+.movie-card {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #3b3b6b;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.movie-card img {
+  max-width: 250px; /* Slightly smaller image */
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.movie-card img:hover {
+  transform: scale(1.02);
+}
+
+.movie-card .movie-title {
+  font-size: 1.8em;
+  color: #e0e0e0;
+  margin-bottom: 15px;
+}
+
+/* Result Messages */
+.result-message {
+  font-size: 1.3em;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.result-message.correct {
+  color: #4CAF50; /* Green for correct */
+}
+
+.result-message.wrong {
+  color: #f44336; /* Red for wrong */
+}
